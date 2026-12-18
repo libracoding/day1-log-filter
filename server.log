@@ -1,0 +1,6 @@
+2026-12-18 08:00:01 INFO Backup job started
+2026-12-18 08:02:15 WARNING Disk space at 82% on /dev/sda1
+2026-12-18 08:05:40 ERROR Database connection timed out
+2026-12-18 08:06:10 INFO Retry scheduled in 60 seconds
+2026-12-18 08:07:12 ERROR Retry failed: port 5432 unreachable
+2026-12-18 08:10:00 INFO Daily health check completed
